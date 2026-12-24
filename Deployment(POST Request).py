@@ -1,7 +1,7 @@
 # This File Is A Test File For Deployment(Webhook).py
 import sys
 
-import requests as req
+import requests as req  # type: ignore
 
 try:
     deployment_response = req.post(
