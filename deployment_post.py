@@ -7,7 +7,11 @@ try:
     deployment_response = req.post(
         "http://127.0.0.1:5000/deploymentwebhook",
         headers={"Api-key": "94374fbjdfjh3"},
-        json={"Deployment": "succeded"},
+        json={
+            "Deployment": "succeeded",
+            "Troops Deployed": 109000,
+            "Deployed Commander": "Sun Tzu",
+        },
         timeout=3,
     )
 except req.exceptions.Timeout:
